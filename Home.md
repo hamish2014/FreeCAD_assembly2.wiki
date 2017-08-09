@@ -11,6 +11,7 @@ Assembly workbench for FreeCAD v0.16 with support for importing parts from exter
 * spacial constraints are then added to assemble the imported parts
 
 ### Features
+* fixed position constraint
 * circular edge constraint
 * axial constraint
 * plane constraint
