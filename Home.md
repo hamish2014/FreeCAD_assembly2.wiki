@@ -2,7 +2,7 @@
 
 ## FreeCAD_assembly2
 
-Assembly workbench for FreeCAD v0.16 with support for importing parts from external files.
+Assembly workbench for FreeCAD v0.16+ with support for importing parts from external files.
 
 ### Intended work-flow:
 * each part in the assembly is designed in its own FreeCAD file
